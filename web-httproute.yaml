@@ -12,6 +12,6 @@ spec:
         - path:
             type: PathPrefix
             value: /
-    - backendRefs:
+      backendRefs:
         - name: web-service
           port: 80
